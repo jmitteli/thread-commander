@@ -5,7 +5,8 @@ project(thread-commander LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(thread-commander main.cpp)
+add_executable(thread-commander main.cpp
+    cputopology.h cputopology.cpp)
 
 include(GNUInstallDirs)
 install(TARGETS thread-commander
