@@ -13,4 +13,8 @@ Modern CPU architectures often consist of many different types of cores. Those c
 + App can automatically move all other processes to designated threads
 + Watchdog moves new processes that are created while the app is running
 
+## Step 1
+First step is to get working CLI application that reads CPU topology from system files.
+**Under development**
+
 
